@@ -3,6 +3,8 @@
 
     openssl req -x509 -nodes -newkey rsa:2048 -keyout private.pem -out public_nopass.pem
 
+-x509 is for self-signed, the public_nopass.pem is a self signed certificate without encryption.
+
 > Encrypt your larger file:
 
     openssl smime -encrypt -aes256 -in bigfile.tar -binary -outform DEM -out bigfile.tar.ssl public.pem

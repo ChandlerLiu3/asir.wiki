@@ -1,1 +1,1 @@
-discuss with me in Google+, https://plus.google.com/103350668200668035621
+Reach me on Google+ (https://plus.google.com/103350668200668035621)

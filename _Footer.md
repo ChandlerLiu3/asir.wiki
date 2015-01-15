@@ -1,1 +1,3 @@
-Reach me on Google+ (https://plus.google.com/103350668200668035621)
+Lost? [[Back to Home|Home]]
+
+  Reach me on Google+ (https://plus.google.com/103350668200668035621)

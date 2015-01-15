@@ -1,3 +1,4 @@
+## Easy Steps with un-encrypted private
 > Create your key-pair:
 
     openssl req -x509 -nodes -newkey rsa:2048 -keyout private.pem -out public_nopass.pem
@@ -9,3 +10,13 @@
 > Decrypt your file:
 
     openssl smime -decrypt -in bigfile.tar.ssl -binary -inform DEM -inkey privatekey.pem -out bigfile.tar
+
+## Encrypt the private key with a password
+
+> encrypt
+
+    openssl rsa -des3 -in encrypted.key -out decrypted.key
+
+> decrypt
+
+    openssl rsa -in encrypted.key -out decrypted.key

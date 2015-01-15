@@ -15,7 +15,7 @@
 
 > encrypt
 
-    openssl rsa -des3 -in encrypted.key -out decrypted.key
+    openssl rsa -des3 -in un-encrypted.key -out encrypted.key
 
 > decrypt
 

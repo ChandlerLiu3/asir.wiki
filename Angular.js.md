@@ -1,0 +1,1 @@
+cannot install its test framework, web-driver needs proxy to install, but the npm does not support socks5.

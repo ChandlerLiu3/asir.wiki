@@ -2,6 +2,12 @@
 
 ## Why should I "Update service Componentand BSWM Descriptions"?
 
+## RTE name mapping
+
+There is macro definition as an alias of the RTE interfaces, such as:
+
+    #define Rte_Call_PortDet_ReportError Rte_Call_SwcCyclicCounter_PortDet_ReportError
+
 ## OSEK
 
 > OSEK-VDK (Vehicle Distributed eXecutive)

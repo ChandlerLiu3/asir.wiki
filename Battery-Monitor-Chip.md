@@ -44,6 +44,50 @@ Both sections have an independent set of operating states, and shutdown timeout.
 > States
 
 * IDLE
+  + isoSPI ports: all power down
+  + WakeUp to READY state
+  + t<sub>READY</sub> < t<sub>WAKE</sub>
+  + when core is in STANDBY state, isoSPI circuit goes to READY state in t<sub>READY</sub> 
 * READY
+  + after t<sub>IDLE</sub> = 5.5ms without activity, the chip goes back to IDLE
+  + state turns to ACTIVE when data is transmitting or receiving.
 * ACTIVE
+  + transmitting or receiving data
+  + cost the most power
+  + supply current increase with clock frequency, because the isoSPI pulse density increases.
+
+### ADCs
+
+  2 ADCs per LTC6804, they can work at the same time, simultaneously.
+
+> ADC modes
+
+6 modes from 27Hz (filtered), 7k Hz (normal) to 27k Hz (Fast).
+
+> Measuring Cell Voltages (ADCV)
+
+    * select number of channels
+    * choose ADC mode
+    * C0 - C12, 13 pins measures 12 pairs of input: C1 - C0, C2 - C1, ...
+    * under / over voltage: configuration register group, set a flag for overflow in the status register group B.
+
+> Auxiliary (GPIO) Measurements (ADAX)
+
+    * measure GPIO input, GPIO1-5,
+    * OK to choose an ADC mode
+    * also measures the 2nd reference
+
+> Measure Cell voltage and GPIOs (ADCVAX)
+
+    * measure the 12 cell
+    * measure the GPIO1 and GPIO2
+
+> ADSTAT Command (Measuring Internal Device Parameters) for system diagnostics
+
+    * ITMP: internal die temperature
+    * SOC: sum of all cells, in the status register group A.
+    * VA: analog power supply
+    * VD: digital power supply
+
+### 
 

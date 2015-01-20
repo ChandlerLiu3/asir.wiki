@@ -21,7 +21,7 @@ Both sections have an independent set of operating states, and shutdown timeout.
     + watchdog timed out
 * standby
 * refup
-    + 
+ + REFON bit needs to 1, so that the chip can get into this state
 * measure
 
 

@@ -17,8 +17,11 @@ Both sections have an independent set of operating states, and shutdown timeout.
 > states
 
 * sleep
+    + reference and ADC are powered down
+    + watchdog timed out
 * standby
 * refup
+    + 
 * measure
 
 

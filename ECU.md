@@ -17,7 +17,9 @@ There is macro definition as an alias of the RTE interfaces, such as:
 
 > how to add network channel?
 
-> 
+## What is the AUTOSAR standard interface?
+
+## 
 
 ## OSEK
 

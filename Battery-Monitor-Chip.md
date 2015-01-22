@@ -39,7 +39,8 @@ Both sections have an independent set of operating states, and shutdown timeout.
 
 ### isoSPI circuit
 
-> LTC6804-1, 2 ports, (A and B) daisy-chain communication; LTC6804-2, 1 port (A)
+* LTC6804-1, 2 ports, (A and B) daisy-chain communication;
+* LTC6804-2, 1 port (A)
 
 > States
 

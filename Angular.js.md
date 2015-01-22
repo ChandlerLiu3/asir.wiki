@@ -1,1 +1,7 @@
-cannot install its test framework, web-driver needs proxy to install, but the npm does not support socks5.
+
+  angular.module('phonecatFilters', []).filter('checkmark', function() {
+    return function(input) {
+      return input ? '\u2713' : '\u2718';
+    };
+  });
+The name of our filter is "checkmark". The input evaluates to either true or false, and we return one of the two unicode characters we have chosen to represent true (\u2713 -> ✓) or false (\u2718 -> ✘).

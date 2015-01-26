@@ -10,7 +10,7 @@ After some search and comparison, the CKEditor seems the best.
     
           if (!ngModel) return;
     
-          ck.on('pasteState', function() {
+          ck.on('change', function() {
             scope.$apply(function() {
               ngModel.$setViewValue(ck.getData());
             });

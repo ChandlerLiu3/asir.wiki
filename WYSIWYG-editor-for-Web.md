@@ -19,6 +19,9 @@ After some search and comparison, the CKEditor seems the best.
           ngModel.$render = function(value) {
             ck.setData(ngModel.$viewValue);
           };
+
+          // destroy CK editor when change the $location
+          elm.bind('$destroy', function() { ck.destroy(); });
         }
       };
     });

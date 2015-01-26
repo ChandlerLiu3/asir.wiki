@@ -4,6 +4,7 @@
 
 1. inject the "$location"
 2. call $location.path("/new/path");
+3. when this switch is invoked in ajax thread, a $scope.$apply() is necessary.
 
 > switch view via hyper link
 

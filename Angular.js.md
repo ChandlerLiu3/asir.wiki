@@ -1,5 +1,21 @@
+## Routing
 
-Interesting UTF-8 characters:
+> switch view via $location
+
+1. inject the "$location"
+2. call $location.path("/new/path");
+
+> switch view via hyper link
+
+1. href="#/new/path"
+
+> parameter in URL
+
+1. routerProvider.when("/path/:parameter", {view url, controller});
+2. actual URL: "#/path/value";
+
+## Mis
+> Interesting UTF-8 characters:
 
     angular.module('phonecatFilters', []).filter('checkmark', function() {
       return function(input) {

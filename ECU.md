@@ -19,7 +19,19 @@ There is macro definition as an alias of the RTE interfaces, such as:
 
 ## What is the AUTOSAR standard interface?
 
-## 
+## RTE event
+
+> Where does it come?
+
+* ..
+
+> How does a data received event (DRE) drive the data receiver?
+
+* How does the receiver get the data?
+
+> The S/R can work without DRE by explicitly RTE API call.
+
+the receiver will get the current value when calling the API.
 
 ## OSEK
 

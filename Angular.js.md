@@ -28,8 +28,11 @@ The name of our filter is "checkmark". The input evaluates to either true or fal
 
 > bootstrap components
 
-[http://getbootstrap.com/components/]
+http://getbootstrap.com/components/
 
 * glyphicon glyphicon-thumbs-up
 * glyphicon glyphicon-thumbs-down
 
+> bootstrap components encapsulated by angular.js
+
+http://angular-ui.github.io/bootstrap/

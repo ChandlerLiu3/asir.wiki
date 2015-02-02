@@ -26,6 +26,7 @@ This is equivalent to:
 * A's top above B's bottom, and
 * A's bottom below B's Top
 
-*Note 1*: It is fairly obvious this same principle can be extended to any number of dimensions.
+**Note 1**:  It is fairly obvious this same principle can be extended to any number of dimensions.  
 
-*Note 2*: It should also be fairly obvious to count overlaps of just one pixel, change the < and/or the > on that boundary to a <= or a >=.
+**Note 2**:  It should also be fairly obvious to count overlaps of just one pixel, change the `<` and/or the `>` on that boundary to a `<=` or a `>=`.
+

@@ -15,6 +15,10 @@
 1. routerProvider.when("/path/:parameter", {view url, controller});
 2. actual URL: "#/path/value";
 
+## Lazy loading with "in-view" directive
+
+https://github.com/thenikso/angular-inview
+
 ## Mis
 > Interesting UTF-8 characters:
 

@@ -33,6 +33,14 @@ There is macro definition as an alias of the RTE interfaces, such as:
 
 the receiver will get the current value when calling the API.
 
+> DET Error Hook, user callback function
+
+* OS_TASK_Rte_TimeTask
+  + CanSM_MainFunction
+  + CanSM_MainFunctionInternal
+    - Det_ReportError -> macro DET_NOTIFICATIONS (generated)
+      * My_DetCallback (configured)
+
 ## OSEK
 
 > OSEK-VDK (Vehicle Distributed eXecutive)

@@ -1,3 +1,5 @@
+[[vimrc]]
+
 [[Computer Graphics]]
 
 [[WYSIWYG editor for Web]]

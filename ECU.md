@@ -71,3 +71,11 @@ The most common application for ISO-TP is the transfer of diagnostic messages wi
 Unified Diagnostic Services (UDS) specifies data link independent requirements of automotive diagnostic services in road vehicles.[1] UDS is codified in ISO 14229-1:2013 and allows diagnostics to control functions on an in-vehicle Electronic Control Unit (ECU). Typical functions ECUs control are electronic fuel injection(EFI), automatic gear box, anti-lock braking system, etc. all connected to a serial data link embedded in a road vehicle. The diagnostic communication over controller area network (DoCAN) is specified in ISO 15765-3[2] and ISO 14229-3.
 
 Keyword Protocol 2000, abbreviated KWP2000, is a communications protocol used for on-board vehicle diagnostics systems (OBD). This protocol covers the application layer in the OSI model of computer networking. The protocol is standardized by International Organization for Standardization as ISO 14230. KWP2000 also covers the session layer in the OSI model, in terms of starting, maintaining and terminating a communications session.
+
+## Tools
+
+### Debugger - Lauterbach / Trace32
+
+* Trace32 - ICE: In circuit emulator
+* Trace32 - ICD: In circuit debugger
+* Trace32 - FIRE: Fully Integrated RISC emulator

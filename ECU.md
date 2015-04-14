@@ -2,6 +2,9 @@
 
 ## Why should I "Update service Component and BSWM Descriptions"?
 
+1. load the Bsw service require port info, and we need to re-connect them to Bsw
+2. probably load the events defined in SWC, and we need to map events to OS tasks.
+
 ## What does mean "Calculate handle IDs"?
 
 

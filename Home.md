@@ -5,7 +5,7 @@
 [[WYSIWYG editor for Web]]
 
 ### ECU:
-* [[General | ECU]]
+* [[General ECU knowledge | ECU]]
 * [[ECU - SPI and digital communication]]
 
 [[Encrypt large file with RSA]]

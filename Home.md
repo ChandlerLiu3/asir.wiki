@@ -4,8 +4,9 @@
 
 [[WYSIWYG editor for Web]]
 
-[[ECU]]
-[[ECU - SPI and digital communication]]
+### ECU:
+* [[General | ECU]]
+* [[ECU - SPI and digital communication]]
 
 [[Encrypt large file with RSA]]
 

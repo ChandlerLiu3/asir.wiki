@@ -3,8 +3,23 @@
 * Since early 1980s
 * diagnostic information has varied widely, exceeded the original purpose (might be emission testing, 排放检测)
 
-## OBD-I (mainly for the emission control system) 
-* 
+## Standard Interfaces 
 
+* ALDL (Assembly Line Diagnostic Link), PCM (powertrain control modules) 
+    * GM ECM (Engine control module) in 1980
+    * 8K bit/s, in 1986, GM XDE-5024B
+    * SAE (Society of Automotive Engineers) standardized diagnostic connector and test signals (DTCs), in 1988
+* OBD-I (mainly for the emission control system) 
+    * The California Air Resources Board (CARB) requires, al new vehicles have some basic OBD capacbility, in 1991. The requirements are generally referred to "OBD-I". 史称OBD-I
+    * LA: Los Angeles 排放污染非常严重
+* OBD-1.5 GM in 1994, 1995
+    * CARB issues the OBD-II
+* OBD-II, in 1996
+    * OBD-II is made mandatory in U.S.
+* E-OBD is made by EU (European Union) in 2001
+* E-OBD is mandatory by European Union in 2003
+* ISO-15765-4 is required to all cars sold in U.S. in 2008;
+    * GB18352, 2008.7.1, in China for light vehicles
+* HD-OBD (Heavy Duty) is mandatory for the non-passenger car in US, in 2010
 
 # UDS

@@ -16,6 +16,7 @@
     * CARB issues the OBD-II
 * OBD-II, in 1996
     * OBD-II is made mandatory in U.S.
+    * ![OBD-II connector on car](http://en.wikipedia.org/wiki/File:OBD_002.jpg).
 * E-OBD is made by EU (European Union) in 2001
 * E-OBD is mandatory by European Union in 2003
 * ISO-15765-4 is required to all cars sold in U.S. in 2008;

@@ -24,4 +24,14 @@
     * GB18352, 2008.7.1, in China for light vehicles
 * HD-OBD (Heavy Duty) is mandatory for the non-passenger car in US, in 2010
 
+## OBD-II signal protocols
+
+* SAE J1850 WPM (pulse-width modulation)
+* SAE J1850 VPW (variable pulse width, 10.4/41.6 kbps)
+* ISO 9141-2
+* ISO 14230 KWP200 (keyword protocol 2000)
+* ISO 15765 CAN-TP (250 kbps - 500k bps)
+    * pin 6: CAN High
+    * pin 14: CAN Low
+
 # UDS

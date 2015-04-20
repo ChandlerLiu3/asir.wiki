@@ -36,6 +36,8 @@ OBD-II can only run on these 5 protocols:
     * pin 6: CAN High
     * pin 14: CAN Low
 
+ISO 27145, SAE J1939-73
+
 ## Protocol in different levels
 
 * Physical layer:
@@ -50,3 +52,5 @@ Basically, it is an application level protocol, ISO 14229-1.
 UDS runs on the top of ISO 15765-2, CAN-TP, or on some other TP.
 
 MVCI (modular vehicle communication interface), A node works between the ECUs and the diagnostic device.
+
+Each OEM has its own UDS and Fault memory specification.

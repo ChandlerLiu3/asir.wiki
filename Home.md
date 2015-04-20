@@ -12,6 +12,7 @@
 * [[Web Application Client Side]]
 
 ### ECU:
+* [[Diagnostics]]
 * [[General ECU knowledge | ECU]]
 * [[ECU - SPI and digital communication]]
 * [[Battery Monitor Chip]]

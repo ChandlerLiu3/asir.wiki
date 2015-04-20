@@ -26,6 +26,8 @@
 
 ## OBD-II signal protocols
 
+OBD-II can only run on these 5 protocols:
+
 * SAE J1850 WPM (pulse-width modulation)
 * SAE J1850 VPW (variable pulse width, 10.4/41.6 kbps)
 * ISO 9141-2
@@ -35,3 +37,5 @@
     * pin 14: CAN Low
 
 # UDS
+
+Basically, it is an application level protocol, ISO 14229-1.

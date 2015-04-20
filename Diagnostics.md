@@ -36,8 +36,17 @@ OBD-II can only run on these 5 protocols:
     * pin 6: CAN High
     * pin 14: CAN Low
 
+## Protocol in different levels
+
+* Physical layer:
+    * SAE1969, J1939
+* Data Link: 
+    * k线，CAN and KWP2000
+
 # UDS
 
 Basically, it is an application level protocol, ISO 14229-1.
 
-UDS runs on the top of ISO 15765-2, CAN-TP.
+UDS runs on the top of ISO 15765-2, CAN-TP, or on some other TP.
+
+MVCI (modular vehicle communication interface), A node works between the ECUs and the diagnostic device.

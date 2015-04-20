@@ -32,10 +32,12 @@ OBD-II can only run on these 5 protocols:
 * SAE J1850 VPW (variable pulse width, 10.4/41.6 kbps)
 * ISO 9141-2
 * ISO 14230 KWP200 (keyword protocol 2000)
-* ISO 15765 CAN-TP (250 kbps - 500k bps)
+* ISO 15765 CAN (250 kbps - 500k bps)
     * pin 6: CAN High
     * pin 14: CAN Low
 
 # UDS
 
 Basically, it is an application level protocol, ISO 14229-1.
+
+UDS runs on the top of ISO 15765-2, CAN-TP.

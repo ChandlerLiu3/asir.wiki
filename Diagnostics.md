@@ -49,8 +49,14 @@ ISO 27145, SAE J1939-73
 
 Basically, it is an application level protocol, ISO 14229-1.
 
-UDS runs on the top of ISO 15765-2, CAN-TP, or on some other TP.
+UDS runs on the top of ISO 15765-2, CAN-TP, or on some other TP like FlexRay TP, Ethernet TCP/IP, LIN TP, K-Line TP.
 
 MVCI (modular vehicle communication interface), A node works between the ECUs and the diagnostic device.
 
 Each OEM has its own UDS and Fault memory specification.
+
+# ISO 15765-2 CAN-TP
+
+UDS can work on CAN-TP, and this base is used more frequently.
+
+
